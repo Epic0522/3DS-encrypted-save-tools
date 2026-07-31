@@ -5,6 +5,10 @@
 整个迁移过程在浏览器内完成。选择的 `Progress` 和 `course000`～`course220`
 不会上传到服务器，也不会写回原文件；输出为可供 Checkpoint 恢复的 ZIP。
 
+`npm run build:standalone` 会生成一个完全自包含的
+`standalone-dist/index.html`。它可以直接复制到任何电脑，双击后离线运行，
+不需要本地服务器。
+
 ## 功能
 
 - 检查备份结构、配对号、槽位、课程和校验值。

@@ -42,20 +42,25 @@ test("server-renders the finished migrator shell", async () => {
 });
 
 test("keeps all save processing in the client bundle", async () => {
-  const [page, core, layout, packageJson] = await Promise.all([
+  const [page, core, layout, packageJson, standalone] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../lib/smm3ds.ts", import.meta.url), "utf8"),
     readFile(new URL("../app/layout.tsx", import.meta.url), "utf8"),
     readFile(new URL("../package.json", import.meta.url), "utf8"),
+    readFile(new URL("../standalone-dist/index.html", import.meta.url), "utf8"),
   ]);
 
   assert.match(page, /^"use client";/);
   assert.match(page, /readBrowserFiles/);
   assert.match(page, /JSZip/);
-  assert.match(core, /crypto\.subtle\.digest/);
+  assert.match(core, /from "js-sha256"/);
   assert.match(core, /finalizeMigration/);
   assert.doesNotMatch(page + core, /\bfetch\s*\(/);
   assert.match(layout, /SMM3DS Save Migrator/);
   assert.doesNotMatch(layout, /Starter Project|codex-preview|_sites-preview/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
+  assert.match(standalone, /SMM3DS Save Migrator · 离线版/);
+  assert.match(standalone, /LOCAL PROCESSING/);
+  assert.doesNotMatch(standalone, /<script[^>]+\bsrc=/i);
+  assert.doesNotMatch(standalone, /<link[^>]+\bhref=/i);
 });

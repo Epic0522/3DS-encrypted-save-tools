@@ -1,3 +1,5 @@
+import { sha256 as sha256Hex } from "js-sha256";
+
 export const PROGRESS_SIZE = 0x8018;
 export const COURSE_SIZE = 0x4301c;
 export const COURSE220_SIZE = 0x1c1c;
@@ -81,9 +83,7 @@ export function crc32(data: Uint8Array, offset: number, length: number, seed: nu
 }
 
 async function sha256(data: Uint8Array) {
-  const copy = new Uint8Array(data);
-  const digest = await crypto.subtle.digest("SHA-256", copy.buffer);
-  return hex(new Uint8Array(digest));
+  return sha256Hex(data);
 }
 
 function requireFile(files: FileSet, name: string, expectedSize: number) {
