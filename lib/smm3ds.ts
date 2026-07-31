@@ -115,7 +115,7 @@ function slotTable(data: Uint8Array) {
 function activePhysicalCourses(data: Uint8Array) {
   const active = [...slotTable(data)].filter((value) => value !== 0xff);
   if (active.some((value) => value >= COURSE_COUNT)) {
-    fail("Progress 引用了 course000～course219 范围外的物理课程。");
+    fail("Progress 引用了 course000～course219 范围外的物理关卡。");
   }
   return [...new Set(active)].sort((left, right) => left - right);
 }
@@ -185,7 +185,7 @@ export async function inspectBackup(saveFiles: FileSet, extFiles: FileSet) {
     { label: "Progress 校验和", ok: progressOk, detail: progressOk ? "有效" : "不匹配" },
     { label: "course220 槽位镜像", ok: mirrorOk, detail: mirrorOk ? "与 Progress 一致" : "不一致" },
     { label: "仓库配对号", ok: pairMismatches === 0 && dummyPairOk, detail: pairMismatches === 0 && dummyPairOk ? "221 个文件一致" : `${pairMismatches + (dummyPairOk ? 0 : 1)} 个不一致` },
-    { label: "课程外层校验", ok: invalidCourseChecksums === 0, detail: invalidCourseChecksums === 0 ? "全部有效" : `${invalidCourseChecksums} 个无效` },
+    { label: "关卡外层校验", ok: invalidCourseChecksums === 0, detail: invalidCourseChecksums === 0 ? "全部有效" : `${invalidCourseChecksums} 个无效` },
     { label: "course220 外层校验", ok: dummyChecksum.outer, detail: dummyChecksum.outer ? "有效" : "无效" },
     { label: "course220 内部 CRC32", ok: true, detail: dummyChecksum.inner ? "与 OCDM 算法一致" : "原游戏陈旧值；输出时会规范化" },
   ];
@@ -242,7 +242,7 @@ export async function finalizeMigration(
   if (!progressChecksumValid(source)) fail("来源 Progress 校验失败。");
   if (!progressChecksumValid(paired)) fail("目标重建 Progress 校验失败。");
   if (![...slotTable(paired)].every((value) => value === 0xff)) {
-    fail("目标 Save 不是刚重建的空白课程仓库：槽位表并非全空。");
+    fail("目标 Save 不是刚重建的空白关卡仓库：槽位表并非全空。");
   }
 
   const sourceDummy = course(sourceExt, COURSE_COUNT);
@@ -262,7 +262,7 @@ export async function finalizeMigration(
   for (let index = 0; index < COURSE_COUNT; index += 1) {
     const data = course(pairedExt, index);
     if (!isBlankCourse(data)) {
-      fail(`目标 ${String(index).padStart(3, "0")} 号课程文件不是空白，拒绝覆盖。`);
+      fail(`目标 ${String(index).padStart(3, "0")} 号关卡文件不是空白，拒绝覆盖。`);
     }
     if (!same(pairId(data), targetPair)) {
       fail(`目标 course${String(index).padStart(3, "0")} 配对号不一致。`);

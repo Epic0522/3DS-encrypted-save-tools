@@ -73,7 +73,7 @@ assert.equal(
 
 await assert.rejects(
   () => finalizeMigration(sourceSave, sourceExt, originalTargetSave, fileSet(path.join(root, "G smm ext"))),
-  /不是刚重建的空白课程仓库/,
+  /不是刚重建的空白关卡仓库/,
 );
 
 console.log("PASS: browser core matches the hardware-verified v4 output");

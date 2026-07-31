@@ -33,11 +33,10 @@ test("server-renders the finished migrator shell", async () => {
   assert.match(html, /<title>SMM3DS Save Migrator<\/title>/i);
   assert.match(html, /SMM3DS/);
   assert.match(html, /MIGRATOR/);
-  assert.match(html, /LOCAL PROCESSING/);
-  assert.match(html, /存档不会离开这台设备/);
+  assert.doesNotMatch(html, /LOCAL PROCESSING|存档不会离开这台设备/);
   assert.match(html, /检查备份/);
   assert.match(html, /建立目标身份/);
-  assert.match(html, /迁移课程/);
+  assert.match(html, /迁移关卡/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
 });
 
@@ -60,7 +59,7 @@ test("keeps all save processing in the client bundle", async () => {
   assert.doesNotMatch(layout, /Starter Project|codex-preview|_sites-preview/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
   assert.match(standalone, /SMM3DS Save Migrator · 离线版/);
-  assert.match(standalone, /LOCAL PROCESSING/);
+  assert.doesNotMatch(standalone, /LOCAL PROCESSING|存档不会离开这台设备/);
   assert.doesNotMatch(standalone, /<script[^>]+\bsrc=/i);
   assert.doesNotMatch(standalone, /<link[^>]+\bhref=/i);
 });

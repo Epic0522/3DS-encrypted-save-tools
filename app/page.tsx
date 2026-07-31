@@ -15,10 +15,10 @@ import {
 type Mode = "inspect" | "prepare" | "finalize";
 type Notice = { kind: "success" | "error" | "info"; text: string } | null;
 
-const modes: Array<{ id: Mode; number: string; label: string; hint: string }> = [
-  { id: "inspect", number: "00", label: "检查备份", hint: "只读，不生成文件" },
-  { id: "prepare", number: "01", label: "建立目标身份", hint: "生成第一阶段 Progress" },
-  { id: "finalize", number: "02", label: "迁移课程", hint: "生成最终恢复包" },
+const modes: Array<{ id: Mode; number: string; label: string }> = [
+  { id: "inspect", number: "00", label: "检查备份" },
+  { id: "prepare", number: "01", label: "建立目标身份" },
+  { id: "finalize", number: "02", label: "迁移关卡" },
 ];
 
 function bytesLabel(bytes: number) {
@@ -73,7 +73,6 @@ function FilePicker({
       }}
     >
       <div className="picker-copy">
-        <span className="picker-kicker">{value ? "READY" : "INPUT"}</span>
         <strong>{label}</strong>
         <span>{value ? value.label : detail}</span>
       </div>
@@ -109,18 +108,15 @@ function FilePicker({
 }
 
 function Panel({
-  eyebrow,
   title,
   children,
 }: {
-  eyebrow: string;
   title: string;
   children: ReactNode;
 }) {
   return (
     <section className="work-panel">
       <div className="panel-heading">
-        <span>{eyebrow}</span>
         <h2>{title}</h2>
       </div>
       {children}
@@ -165,7 +161,7 @@ export default function Home() {
   async function runInspect() {
     if (!inspectSave || !inspectExt) return;
     setBusy(true);
-    setNotice({ kind: "info", text: "正在读取并校验 221 个课程文件……" });
+    setNotice({ kind: "info", text: "正在读取并校验 221 个关卡文件……" });
     try {
       const result = await inspectBackup(inspectSave, inspectExt);
       setInspection(result);
@@ -196,7 +192,7 @@ export default function Home() {
           "2. 在目标机上仅恢复 save/Progress，不要恢复来源机 Extdata。",
           "3. 启动游戏；第一道“存档属于另一台 3DS”提示应当消失。",
           "4. 出现“SD 卡未配对，需要重新建立追加数据”时选择 Yes。",
-          "5. 进入游戏后不要制作或保存新课程，立即退出。",
+          "5. 进入游戏后不要制作或保存新关卡，立即退出。",
           "6. 用 Checkpoint 分别导出此时的 Save 和 Extdata。",
           "7. 回到本页面进行第二阶段。",
           "",
@@ -214,7 +210,7 @@ export default function Home() {
   async function runFinalize() {
     if (!finalSourceSave || !finalSourceExt || !pairedSave || !pairedExt) return;
     setBusy(true);
-    setNotice({ kind: "info", text: "正在迁移课程、换绑仓库并重新计算校验……" });
+    setNotice({ kind: "info", text: "正在迁移关卡、换绑仓库并重新计算校验……" });
     try {
       const result = await finalizeMigration(
         finalSourceSave,
@@ -239,7 +235,7 @@ export default function Home() {
           "",
           `目标仓库配对号：${result.manifest.pairedTarget.pairId}`,
           `迁移可见槽位：${result.manifest.output.visibleSlots}`,
-          `迁移有效课程：${result.manifest.output.activeCourses}`,
+          `迁移有效关卡：${result.manifest.output.activeCourses}`,
           "",
         ].join("\n"),
       );
@@ -249,7 +245,7 @@ export default function Home() {
       );
       setNotice({
         kind: "success",
-        text: `最终包已生成：迁移 ${result.manifest.output.visibleSlots} 个可见槽位、${result.manifest.output.activeCourses} 个有效课程。`,
+        text: `最终包已生成：迁移 ${result.manifest.output.visibleSlots} 个可见槽位、${result.manifest.output.activeCourses} 个有效关卡。`,
       });
     } catch (error) {
       const message = error instanceof MigrationError || error instanceof Error
@@ -267,18 +263,9 @@ export default function Home() {
         <div className="brand-lockup">
           <div className="brand-mark" aria-hidden="true"><span /><span /><span /></div>
           <div>
-            <p>SAVE WORKSHOP / 001</p>
             <h1>SMM3DS<br /><em>MIGRATOR</em></h1>
           </div>
         </div>
-        <div className="privacy-seal">
-          <span className="pulse-dot" />
-          <div><b>LOCAL PROCESSING</b><small>存档不会离开这台设备</small></div>
-        </div>
-        <p className="hero-copy">
-          《超级马里奥制造 Nintendo 3DS 版》数字版跨主机迁移器。
-          将来源进度与课程安全换绑到目标机亲自建立的新仓库。
-        </p>
       </header>
 
       <nav className="mode-nav" aria-label="迁移步骤">
@@ -289,24 +276,20 @@ export default function Home() {
             onClick={() => switchMode(item.id)}
           >
             <span>{item.number}</span>
-            <div><b>{item.label}</b><small>{item.hint}</small></div>
+            <div><b>{item.label}</b></div>
           </button>
         ))}
       </nav>
 
       <div className="workspace">
         <aside className="step-rail">
-          <span>ACTIVE MODULE</span>
           <b>{activeMode.number}</b>
           <p>{activeMode.label}</p>
           <div className="rail-line" />
-          <small>
-            支持 Checkpoint 导出的 Save 与 Extdata。原始文件始终保持只读。
-          </small>
         </aside>
 
         {mode === "inspect" && (
-          <Panel eyebrow="BACKUP DIAGNOSTICS" title="检查一组 Save / Extdata">
+          <Panel title="检查一组 Save / Extdata">
             <div className="picker-grid">
               <FilePicker label="Save 文件夹" detail="包含 Progress" value={inspectSave} onChange={setInspectSave} />
               <FilePicker label="Extdata 文件夹" detail="包含 course000～course220" value={inspectExt} onChange={setInspectExt} />
@@ -324,9 +307,9 @@ export default function Home() {
                 </div>
                 <div className="metric-grid">
                   <article><small>可见槽位</small><strong>{inspection.visibleSlots}</strong><span>/ 220</span></article>
-                  <article><small>有效课程</small><strong>{inspection.activeCourses}</strong><span>files</span></article>
-                  <article><small>非空文件</small><strong>{inspection.nonblankCourses}</strong><span>courses</span></article>
-                  <article><small>空白文件</small><strong>{inspection.blankCourses}</strong><span>courses</span></article>
+                  <article><small>有效关卡</small><strong>{inspection.activeCourses}</strong><span>files</span></article>
+                  <article><small>非空文件</small><strong>{inspection.nonblankCourses}</strong><span>files</span></article>
+                  <article><small>空白文件</small><strong>{inspection.blankCourses}</strong><span>files</span></article>
                 </div>
                 <ul className="checks">
                   {inspection.checks.map((check) => (
@@ -341,10 +324,10 @@ export default function Home() {
         )}
 
         {mode === "prepare" && (
-          <Panel eyebrow="STAGE 01 / CONSOLE IDENTITY" title="让目标机接受来源进度">
+          <Panel title="让目标机接受来源进度">
             <div className="stage-note">
               <b>这一步只生成一个 Progress</b>
-              <p>恢复后由目标 3DS 亲自重新建立空白 Extdata。目标机当前课程会被清除，务必先备份。</p>
+              <p>恢复后由目标 3DS 亲自重新建立空白 Extdata。目标机当前关卡会被清除，务必先备份。</p>
             </div>
             <div className="picker-grid">
               <FilePicker label="来源机 Save" detail="要迁移的完整 Progress" value={sourceSave} onChange={setSourceSave} />
@@ -363,15 +346,15 @@ export default function Home() {
         )}
 
         {mode === "finalize" && (
-          <Panel eyebrow="STAGE 02 / COURSE TRANSFER" title="把课程装入新配对仓库">
+          <Panel title="把关卡装入新配对仓库">
             <div className="stage-note safe">
               <b>目标输入必须是刚重建的空白仓库</b>
-              <p>工具会严格检查 220 个物理课程文件；不是空仓库就会停止，不会冒险覆盖。</p>
+              <p>工具会严格检查 220 个物理关卡文件；不是空仓库就会停止，不会冒险覆盖。</p>
             </div>
             <h3 className="group-label"><span>A</span> 来源机母本</h3>
             <div className="picker-grid">
-              <FilePicker label="来源机 Save" detail="包含原课程槽位表" value={finalSourceSave} onChange={setFinalSourceSave} />
-              <FilePicker label="来源机 Extdata" detail="包含要迁移的课程" value={finalSourceExt} onChange={setFinalSourceExt} />
+              <FilePicker label="来源机 Save" detail="包含原关卡槽位表" value={finalSourceSave} onChange={setFinalSourceSave} />
+              <FilePicker label="来源机 Extdata" detail="包含要迁移的关卡" value={finalSourceExt} onChange={setFinalSourceExt} />
             </div>
             <h3 className="group-label"><span>B</span> 目标机重建样本</h3>
             <div className="picker-grid">
@@ -390,11 +373,6 @@ export default function Home() {
         )}
       </div>
 
-      <footer>
-        <b>SMM3DS SAVE WORKSHOP</b>
-        <span>实机验证：完整进度 + 50 个课程跨主机恢复成功</span>
-        <small>数字版 / 同区域与版本 · 实体版尚未验证</small>
-      </footer>
     </main>
   );
 }
