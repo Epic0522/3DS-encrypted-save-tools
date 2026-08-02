@@ -24,7 +24,3 @@
 npm install
 npm test
 ```
-
-## 作者
-
-epicreds & codexaria
