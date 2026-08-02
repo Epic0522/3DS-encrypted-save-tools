@@ -2,6 +2,12 @@
 
 一组用于处理 Nintendo 3DS 加密及主机绑定存档的离线工具。所有存档都只在浏览器本地处理，不会上传到网络。
 
+<p align="center">
+  <img src="./doc/IMG_0084.jpeg" alt="Super Mario Maker for Nintendo 3DS course data after migration" width="32%">
+  <img src="./doc/IMG_0085.jpeg" alt="Super Mario Maker for Nintendo 3DS progress after migration" width="32%">
+  <img src="./doc/IMG_0086.jpeg" alt="Megami Meguri save data after migration and editing" width="32%">
+</p>
+
 ## 项目
 
 ### [smm3ds-save-migrator-web](./smm3ds-save-migrator-web)
