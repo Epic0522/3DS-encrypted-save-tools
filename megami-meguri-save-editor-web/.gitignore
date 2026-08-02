@@ -1,0 +1,11 @@
+/node_modules
+/coverage
+/dist/
+/dist-standalone/
+/outputs/
+/work/
+*.tsbuildinfo
+.DS_Store
+.env*
+*.pem
+*-debug.log*

@@ -1,0 +1,1840 @@
+{
+  "records": [
+    {
+      "record_index": 0,
+      "name": "ナチュラルヘアー",
+      "type": 1,
+      "save_id": 0
+    },
+    {
+      "record_index": 1,
+      "name": "すっぴん",
+      "type": 2,
+      "save_id": 0
+    },
+    {
+      "record_index": 2,
+      "name": "おひさまケープ",
+      "type": 0,
+      "save_id": 0
+    },
+    {
+      "record_index": 3,
+      "name": "小麦色の麦わら帽子",
+      "type": 1,
+      "save_id": 1
+    },
+    {
+      "record_index": 4,
+      "name": "純白の肩出しワンピ",
+      "type": 0,
+      "save_id": 1
+    },
+    {
+      "record_index": 5,
+      "name": "孔雀青の花飾り",
+      "type": 1,
+      "save_id": 3
+    },
+    {
+      "record_index": 6,
+      "name": "孔雀緑のチャイナ服",
+      "type": 0,
+      "save_id": 3
+    },
+    {
+      "record_index": 7,
+      "name": "黒のフリルリボン",
+      "type": 1,
+      "save_id": 4
+    },
+    {
+      "record_index": 8,
+      "name": "黒のロリータワンピ",
+      "type": 0,
+      "save_id": 4
+    },
+    {
+      "record_index": 9,
+      "name": "珍妙アイマスク：脱",
+      "type": 1,
+      "save_id": 5
+    },
+    {
+      "record_index": 10,
+      "name": "珍妙アイマスク：着",
+      "type": 2,
+      "save_id": 5
+    },
+    {
+      "record_index": 11,
+      "name": "薄水色のパジャマ",
+      "type": 0,
+      "save_id": 5
+    },
+    {
+      "record_index": 12,
+      "name": "ハーフリムメガネ",
+      "type": 2,
+      "save_id": 6
+    },
+    {
+      "record_index": 13,
+      "name": "亜麻色のジャケット",
+      "type": 0,
+      "save_id": 6
+    },
+    {
+      "record_index": 14,
+      "name": "平額",
+      "type": 1,
+      "save_id": 7
+    },
+    {
+      "record_index": 15,
+      "name": "巫女装束",
+      "type": 0,
+      "save_id": 7
+    },
+    {
+      "record_index": 16,
+      "name": "オーバルメガネ",
+      "type": 2,
+      "save_id": 8
+    },
+    {
+      "record_index": 17,
+      "name": "鈍色の制服ブレザー",
+      "type": 0,
+      "save_id": 8
+    },
+    {
+      "record_index": 18,
+      "name": "白茶のイヤーマフ",
+      "type": 1,
+      "save_id": 9
+    },
+    {
+      "record_index": 19,
+      "name": "桑色のダッフルコート",
+      "type": 0,
+      "save_id": 9
+    },
+    {
+      "record_index": 20,
+      "name": "紺碧のベレー帽",
+      "type": 1,
+      "save_id": 10
+    },
+    {
+      "record_index": 21,
+      "name": "おしゃれパティシエ",
+      "type": 0,
+      "save_id": 10
+    },
+    {
+      "record_index": 22,
+      "name": "藤色カチューム",
+      "type": 1,
+      "save_id": 11
+    },
+    {
+      "record_index": 23,
+      "name": "キュートスケーター",
+      "type": 0,
+      "save_id": 11
+    },
+    {
+      "record_index": 24,
+      "name": "アクティブチアリボン",
+      "type": 1,
+      "save_id": 12
+    },
+    {
+      "record_index": 25,
+      "name": "アクティブチアガール",
+      "type": 0,
+      "save_id": 12
+    },
+    {
+      "record_index": 26,
+      "name": "純白のカチューシャ",
+      "type": 1,
+      "save_id": 13
+    },
+    {
+      "record_index": 27,
+      "name": "涼しげ和風メイド",
+      "type": 0,
+      "save_id": 13
+    },
+    {
+      "record_index": 28,
+      "name": "正統弓道着",
+      "type": 0,
+      "save_id": 14
+    },
+    {
+      "record_index": 29,
+      "name": "紺色のヘアバンド",
+      "type": 1,
+      "save_id": 15
+    },
+    {
+      "record_index": 30,
+      "name": "白紺のバスケウェア",
+      "type": 0,
+      "save_id": 15
+    },
+    {
+      "record_index": 31,
+      "name": "黄金のティアラ",
+      "type": 1,
+      "save_id": 16
+    },
+    {
+      "record_index": 32,
+      "name": "黄金のイヤリング",
+      "type": 2,
+      "save_id": 16
+    },
+    {
+      "record_index": 33,
+      "name": "空色の舞踏会ドレス",
+      "type": 0,
+      "save_id": 16
+    },
+    {
+      "record_index": 34,
+      "name": "深紅のビンディー",
+      "type": 1,
+      "save_id": 17
+    },
+    {
+      "record_index": 35,
+      "name": "茶水晶のイヤリング",
+      "type": 2,
+      "save_id": 17
+    },
+    {
+      "record_index": 36,
+      "name": "ホットサリー",
+      "type": 0,
+      "save_id": 17
+    },
+    {
+      "record_index": 37,
+      "name": "黄バラの花冠",
+      "type": 1,
+      "save_id": 18
+    },
+    {
+      "record_index": 38,
+      "name": "田舎娘ディアンドル",
+      "type": 0,
+      "save_id": 18
+    },
+    {
+      "record_index": 39,
+      "name": "白地小花柄のアオザイ",
+      "type": 0,
+      "save_id": 19
+    },
+    {
+      "record_index": 40,
+      "name": "桃と深紅の花飾り",
+      "type": 1,
+      "save_id": 20
+    },
+    {
+      "record_index": 41,
+      "name": "葡萄色花柄チャイナ服",
+      "type": 0,
+      "save_id": 20
+    },
+    {
+      "record_index": 42,
+      "name": "白のフリルリボン",
+      "type": 1,
+      "save_id": 21
+    },
+    {
+      "record_index": 43,
+      "name": "白のロリータワンピ",
+      "type": 0,
+      "save_id": 21
+    },
+    {
+      "record_index": 44,
+      "name": "紺青アイマスク：脱",
+      "type": 1,
+      "save_id": 22
+    },
+    {
+      "record_index": 45,
+      "name": "紺青のアイマスク：着",
+      "type": 2,
+      "save_id": 22
+    },
+    {
+      "record_index": 46,
+      "name": "杏色のパジャマ",
+      "type": 0,
+      "save_id": 22
+    },
+    {
+      "record_index": 47,
+      "name": "チョコ色のベレー帽",
+      "type": 1,
+      "save_id": 23
+    },
+    {
+      "record_index": 48,
+      "name": "チョコ色パティシエ",
+      "type": 0,
+      "save_id": 23
+    },
+    {
+      "record_index": 49,
+      "name": "情熱の赤金カチューム",
+      "type": 1,
+      "save_id": 24
+    },
+    {
+      "record_index": 50,
+      "name": "ホットスケーター",
+      "type": 0,
+      "save_id": 24
+    },
+    {
+      "record_index": 51,
+      "name": "フレッシュチアリボン",
+      "type": 1,
+      "save_id": 25
+    },
+    {
+      "record_index": 52,
+      "name": "フレッシュチアガール",
+      "type": 0,
+      "save_id": 25
+    },
+    {
+      "record_index": 53,
+      "name": "黒のヘアバンド",
+      "type": 1,
+      "save_id": 26
+    },
+    {
+      "record_index": 54,
+      "name": "黒のバスケウェア",
+      "type": 0,
+      "save_id": 26
+    },
+    {
+      "record_index": 55,
+      "name": "蒼玉のビンディー",
+      "type": 1,
+      "save_id": 27
+    },
+    {
+      "record_index": 56,
+      "name": "蒼玉のイヤリング",
+      "type": 2,
+      "save_id": 27
+    },
+    {
+      "record_index": 57,
+      "name": "クールサリー",
+      "type": 0,
+      "save_id": 27
+    },
+    {
+      "record_index": 58,
+      "name": "赤バラのアオザイ",
+      "type": 0,
+      "save_id": 28
+    },
+    {
+      "record_index": 59,
+      "name": "象牙色の麦わら帽子",
+      "type": 1,
+      "save_id": 29
+    },
+    {
+      "record_index": 60,
+      "name": "柿色の肩出しワンピ",
+      "type": 0,
+      "save_id": 29
+    },
+    {
+      "record_index": 61,
+      "name": "赤縁メガネ",
+      "type": 2,
+      "save_id": 30
+    },
+    {
+      "record_index": 62,
+      "name": "紺の制服ブレザー",
+      "type": 0,
+      "save_id": 30
+    },
+    {
+      "record_index": 63,
+      "name": "錫色のイヤーマフ",
+      "type": 1,
+      "save_id": 31
+    },
+    {
+      "record_index": 64,
+      "name": "鈍色のダッフルコート",
+      "type": 0,
+      "save_id": 31
+    },
+    {
+      "record_index": 65,
+      "name": "小豆色カチューシャ",
+      "type": 1,
+      "save_id": 32
+    },
+    {
+      "record_index": 66,
+      "name": "縦縞柄の和風メイド",
+      "type": 0,
+      "save_id": 32
+    },
+    {
+      "record_index": 67,
+      "name": "インテリメガネ",
+      "type": 2,
+      "save_id": 33
+    },
+    {
+      "record_index": 68,
+      "name": "藤鼠色のジャケット",
+      "type": 0,
+      "save_id": 33
+    },
+    {
+      "record_index": 69,
+      "name": "華やか弓道着",
+      "type": 0,
+      "save_id": 34
+    },
+    {
+      "record_index": 70,
+      "name": "白銀のティアラ",
+      "type": 1,
+      "save_id": 35
+    },
+    {
+      "record_index": 71,
+      "name": "白銀のイヤリング",
+      "type": 2,
+      "save_id": 35
+    },
+    {
+      "record_index": 72,
+      "name": "山吹色の舞踏会ドレス",
+      "type": 0,
+      "save_id": 35
+    },
+    {
+      "record_index": 73,
+      "name": "赤バラの花冠",
+      "type": 1,
+      "save_id": 36
+    },
+    {
+      "record_index": 74,
+      "name": "町娘ディアンドル",
+      "type": 0,
+      "save_id": 36
+    },
+    {
+      "record_index": 75,
+      "name": "サンタの帽子",
+      "type": 1,
+      "save_id": 38
+    },
+    {
+      "record_index": 76,
+      "name": "サンタガール",
+      "type": 0,
+      "save_id": 38
+    },
+    {
+      "record_index": 77,
+      "name": "トナカイの被り物",
+      "type": 1,
+      "save_id": 39
+    },
+    {
+      "record_index": 78,
+      "name": "トナカイの赤鼻",
+      "type": 2,
+      "save_id": 39
+    },
+    {
+      "record_index": 79,
+      "name": "トナカイの着ぐるみ",
+      "type": 0,
+      "save_id": 39
+    },
+    {
+      "record_index": 80,
+      "name": "初詣の花飾り",
+      "type": 1,
+      "save_id": 37
+    },
+    {
+      "record_index": 81,
+      "name": "初詣の振袖",
+      "type": 0,
+      "save_id": 37
+    },
+    {
+      "record_index": 82,
+      "name": "酉の被り物",
+      "type": 1,
+      "save_id": 40
+    },
+    {
+      "record_index": 83,
+      "name": "酉の尾羽",
+      "type": 2,
+      "save_id": 40
+    },
+    {
+      "record_index": 84,
+      "name": "酉の着ぐるみ",
+      "type": 0,
+      "save_id": 40
+    },
+    {
+      "record_index": 85,
+      "name": "バレンタイン三角巾",
+      "type": 1,
+      "save_id": 41
+    },
+    {
+      "record_index": 86,
+      "name": "バレンタインエプロン",
+      "type": 0,
+      "save_id": 41
+    },
+    {
+      "record_index": 87,
+      "name": "節分オニの角",
+      "type": 1,
+      "save_id": 42
+    },
+    {
+      "record_index": 88,
+      "name": "節分オニの金棒",
+      "type": 2,
+      "save_id": 42
+    },
+    {
+      "record_index": 89,
+      "name": "節分オニ装束",
+      "type": 0,
+      "save_id": 42
+    },
+    {
+      "record_index": 90,
+      "name": "文学少女カチューシャ",
+      "type": 1,
+      "save_id": 2
+    },
+    {
+      "record_index": 91,
+      "name": "文学少女学生メガネ",
+      "type": 2,
+      "save_id": 2
+    },
+    {
+      "record_index": 92,
+      "name": "文学少女セーラー服",
+      "type": 0,
+      "save_id": 2
+    },
+    {
+      "record_index": 93,
+      "name": "キュートメイドブリム",
+      "type": 1,
+      "save_id": 49
+    },
+    {
+      "record_index": 94,
+      "name": "キュートメイドバッチ",
+      "type": 2,
+      "save_id": 49
+    },
+    {
+      "record_index": 95,
+      "name": "キュートメイド",
+      "type": 0,
+      "save_id": 49
+    },
+    {
+      "record_index": 96,
+      "name": "おとぎ巫女前天冠",
+      "type": 1,
+      "save_id": 50
+    },
+    {
+      "record_index": 97,
+      "name": "おとぎ巫女の水引",
+      "type": 2,
+      "save_id": 50
+    },
+    {
+      "record_index": 98,
+      "name": "おとぎ巫女装束",
+      "type": 0,
+      "save_id": 50
+    },
+    {
+      "record_index": 99,
+      "name": "くつろぎヘアバンド",
+      "type": 1,
+      "save_id": 51
+    },
+    {
+      "record_index": 100,
+      "name": "くつろぎレモンパック",
+      "type": 2,
+      "save_id": 51
+    },
+    {
+      "record_index": 101,
+      "name": "くつろぎルームウェア",
+      "type": 0,
+      "save_id": 51
+    },
+    {
+      "record_index": 102,
+      "name": "ウェディングティアラ",
+      "type": 1,
+      "save_id": 52
+    },
+    {
+      "record_index": 103,
+      "name": "ウェディングメイク",
+      "type": 2,
+      "save_id": 52
+    },
+    {
+      "record_index": 104,
+      "name": "ウェディングドレス",
+      "type": 0,
+      "save_id": 52
+    },
+    {
+      "record_index": 105,
+      "name": "さわやかヘアバンド",
+      "type": 1,
+      "save_id": 53
+    },
+    {
+      "record_index": 106,
+      "name": "さわやかラケット",
+      "type": 2,
+      "save_id": 53
+    },
+    {
+      "record_index": 107,
+      "name": "さわやかテニスウェア",
+      "type": 0,
+      "save_id": 53
+    },
+    {
+      "record_index": 108,
+      "name": "三毛猫耳帽子",
+      "type": 1,
+      "save_id": 54
+    },
+    {
+      "record_index": 109,
+      "name": "三毛猫しっぽ",
+      "type": 2,
+      "save_id": 54
+    },
+    {
+      "record_index": 110,
+      "name": "三毛猫ワンピース",
+      "type": 0,
+      "save_id": 54
+    },
+    {
+      "record_index": 111,
+      "name": "アイドルカチューシャ",
+      "type": 1,
+      "save_id": 55
+    },
+    {
+      "record_index": 112,
+      "name": "アイドルバックリボン",
+      "type": 2,
+      "save_id": 55
+    },
+    {
+      "record_index": 113,
+      "name": "アイドルステージ衣装",
+      "type": 0,
+      "save_id": 55
+    },
+    {
+      "record_index": 114,
+      "name": "青春ヘアピン",
+      "type": 1,
+      "save_id": 56
+    },
+    {
+      "record_index": 115,
+      "name": "青春ばんそうこう",
+      "type": 2,
+      "save_id": 56
+    },
+    {
+      "record_index": 116,
+      "name": "青春夏セーラー服",
+      "type": 0,
+      "save_id": 56
+    },
+    {
+      "record_index": 117,
+      "name": "レトロナースキャップ",
+      "type": 1,
+      "save_id": 57
+    },
+    {
+      "record_index": 118,
+      "name": "レトロナースの注射器",
+      "type": 2,
+      "save_id": 57
+    },
+    {
+      "record_index": 119,
+      "name": "レトロナース",
+      "type": 0,
+      "save_id": 57
+    },
+    {
+      "record_index": 120,
+      "name": "ナマハゲの面",
+      "type": 1,
+      "save_id": 58
+    },
+    {
+      "record_index": 121,
+      "name": "ナマハゲの隈取り",
+      "type": 2,
+      "save_id": 58
+    },
+    {
+      "record_index": 122,
+      "name": "ナマハゲヒメ",
+      "type": 0,
+      "save_id": 58
+    },
+    {
+      "record_index": 123,
+      "name": "ユキ帽子",
+      "type": 1,
+      "save_id": 62
+    },
+    {
+      "record_index": 124,
+      "name": "ユキのイヤリング",
+      "type": 2,
+      "save_id": 62
+    },
+    {
+      "record_index": 125,
+      "name": "ユキヒメ",
+      "type": 0,
+      "save_id": 62
+    },
+    {
+      "record_index": 126,
+      "name": "ネコマタの前櫛",
+      "type": 1,
+      "save_id": 60
+    },
+    {
+      "record_index": 127,
+      "name": "ネコマタのしっぽ",
+      "type": 2,
+      "save_id": 60
+    },
+    {
+      "record_index": 128,
+      "name": "ネコマタヒメ",
+      "type": 0,
+      "save_id": 60
+    },
+    {
+      "record_index": 129,
+      "name": "《芸事》の勾玉",
+      "type": 1,
+      "save_id": 64
+    },
+    {
+      "record_index": 130,
+      "name": "《芸事》の神衣",
+      "type": 0,
+      "save_id": 64
+    },
+    {
+      "record_index": 131,
+      "name": "《歌》の勾玉",
+      "type": 1,
+      "save_id": 65
+    },
+    {
+      "record_index": 132,
+      "name": "《歌》の神衣",
+      "type": 0,
+      "save_id": 65
+    },
+    {
+      "record_index": 133,
+      "name": "《結び》の勾玉",
+      "type": 1,
+      "save_id": 66
+    },
+    {
+      "record_index": 134,
+      "name": "《結び》の神衣",
+      "type": 0,
+      "save_id": 66
+    },
+    {
+      "record_index": 135,
+      "name": "《導き》の勾玉",
+      "type": 1,
+      "save_id": 67
+    },
+    {
+      "record_index": 136,
+      "name": "《導き》の神衣",
+      "type": 0,
+      "save_id": 67
+    },
+    {
+      "record_index": 137,
+      "name": "《ものづくり》の勾玉",
+      "type": 1,
+      "save_id": 68
+    },
+    {
+      "record_index": 138,
+      "name": "《ものづくり》の神衣",
+      "type": 0,
+      "save_id": 68
+    },
+    {
+      "record_index": 139,
+      "name": "《花》の勾玉",
+      "type": 1,
+      "save_id": 69
+    },
+    {
+      "record_index": 140,
+      "name": "《花》の神衣",
+      "type": 0,
+      "save_id": 69
+    },
+    {
+      "record_index": 141,
+      "name": "《占い》の勾玉",
+      "type": 1,
+      "save_id": 70
+    },
+    {
+      "record_index": 142,
+      "name": "《占い》の神衣",
+      "type": 0,
+      "save_id": 70
+    },
+    {
+      "record_index": 143,
+      "name": "《料理》の勾玉",
+      "type": 1,
+      "save_id": 71
+    },
+    {
+      "record_index": 144,
+      "name": "《料理》の神衣",
+      "type": 0,
+      "save_id": 71
+    },
+    {
+      "record_index": 145,
+      "name": "雪色ベレー帽",
+      "type": 1,
+      "save_id": 94
+    },
+    {
+      "record_index": 146,
+      "name": "雪色イヤリング",
+      "type": 2,
+      "save_id": 94
+    },
+    {
+      "record_index": 147,
+      "name": "雪色ケープコート",
+      "type": 0,
+      "save_id": 94
+    },
+    {
+      "record_index": 148,
+      "name": "ジョーカーの帽子",
+      "type": 1,
+      "save_id": 95
+    },
+    {
+      "record_index": 149,
+      "name": "ジョーカーのメイク",
+      "type": 2,
+      "save_id": 95
+    },
+    {
+      "record_index": 150,
+      "name": "ジョーカー衣装",
+      "type": 0,
+      "save_id": 95
+    },
+    {
+      "record_index": 151,
+      "name": "苺ニット帽",
+      "type": 1,
+      "save_id": 96
+    },
+    {
+      "record_index": 152,
+      "name": "苺雪ファーイヤリング",
+      "type": 2,
+      "save_id": 96
+    },
+    {
+      "record_index": 153,
+      "name": "苺プリンセスコート",
+      "type": 0,
+      "save_id": 96
+    },
+    {
+      "record_index": 154,
+      "name": "空想蒸気世界ハット",
+      "type": 1,
+      "save_id": 97
+    },
+    {
+      "record_index": 155,
+      "name": "空想蒸気世界ゴーグル",
+      "type": 2,
+      "save_id": 97
+    },
+    {
+      "record_index": 156,
+      "name": "空想蒸気世界スーツ",
+      "type": 0,
+      "save_id": 97
+    },
+    {
+      "record_index": 157,
+      "name": "鉄道作業帽",
+      "type": 1,
+      "save_id": 104
+    },
+    {
+      "record_index": 158,
+      "name": "鉄道作業服",
+      "type": 0,
+      "save_id": 104
+    },
+    {
+      "record_index": 159,
+      "name": "合格祈願はちまき",
+      "type": 1,
+      "save_id": 105
+    },
+    {
+      "record_index": 160,
+      "name": "合格祈願学生服",
+      "type": 0,
+      "save_id": 105
+    },
+    {
+      "record_index": 161,
+      "name": "マザー牧場の花飾り",
+      "type": 1,
+      "save_id": 106
+    },
+    {
+      "record_index": 162,
+      "name": "マザー牧場の制服",
+      "type": 0,
+      "save_id": 106
+    },
+    {
+      "record_index": 163,
+      "name": "カップ",
+      "type": 3,
+      "save_id": 0
+    },
+    {
+      "record_index": 164,
+      "name": "クリスマスセット",
+      "type": 3,
+      "save_id": 2001
+    },
+    {
+      "record_index": 165,
+      "name": "スノーシーズンセット",
+      "type": 3,
+      "save_id": 2002
+    },
+    {
+      "record_index": 166,
+      "name": "バレンタインチョコ",
+      "type": 3,
+      "save_id": 2003
+    },
+    {
+      "record_index": 167,
+      "name": "ミニこいのぼり",
+      "type": 3,
+      "save_id": 2004
+    },
+    {
+      "record_index": 168,
+      "name": "ラムネ瓶",
+      "type": 3,
+      "save_id": 2005
+    },
+    {
+      "record_index": 169,
+      "name": "門松",
+      "type": 3,
+      "save_id": 2006
+    },
+    {
+      "record_index": 170,
+      "name": "はちみつのツボ",
+      "type": 3,
+      "save_id": 2007
+    },
+    {
+      "record_index": 171,
+      "name": "ウェディングブーケ",
+      "type": 3,
+      "save_id": 2008
+    },
+    {
+      "record_index": 172,
+      "name": "桜ミニ盆栽",
+      "type": 3,
+      "save_id": 2009
+    },
+    {
+      "record_index": 173,
+      "name": "卒業証書筒",
+      "type": 3,
+      "save_id": 2010
+    },
+    {
+      "record_index": 174,
+      "name": "ひな祭りセット",
+      "type": 3,
+      "save_id": 2011
+    },
+    {
+      "record_index": 175,
+      "name": "桜餅パフェ",
+      "type": 3,
+      "save_id": 2012
+    },
+    {
+      "record_index": 176,
+      "name": "節分セット",
+      "type": 3,
+      "save_id": 2013
+    },
+    {
+      "record_index": 177,
+      "name": "卒業式袴",
+      "type": 0,
+      "save_id": 43
+    },
+    {
+      "record_index": 178,
+      "name": "卒業式の花飾り",
+      "type": 1,
+      "save_id": 43
+    },
+    {
+      "record_index": 179,
+      "name": "お内裏様の束帯",
+      "type": 0,
+      "save_id": 44
+    },
+    {
+      "record_index": 180,
+      "name": "お内裏様の冠",
+      "type": 1,
+      "save_id": 44
+    },
+    {
+      "record_index": 181,
+      "name": "妖精の桜ドレス",
+      "type": 0,
+      "save_id": 45
+    },
+    {
+      "record_index": 182,
+      "name": "妖精の桜髪飾り",
+      "type": 1,
+      "save_id": 45
+    },
+    {
+      "record_index": 183,
+      "name": "妖精の羽",
+      "type": 2,
+      "save_id": 45
+    },
+    {
+      "record_index": 184,
+      "name": "桜のメイド服",
+      "type": 0,
+      "save_id": 46
+    },
+    {
+      "record_index": 185,
+      "name": "桜のカチューシャ",
+      "type": 1,
+      "save_id": 46
+    },
+    {
+      "record_index": 186,
+      "name": "五月人形の鎧",
+      "type": 0,
+      "save_id": 47
+    },
+    {
+      "record_index": 187,
+      "name": "五月人形の兜",
+      "type": 1,
+      "save_id": 47
+    },
+    {
+      "record_index": 188,
+      "name": "ミツバチドレス",
+      "type": 0,
+      "save_id": 48
+    },
+    {
+      "record_index": 189,
+      "name": "ミツバチティアラ",
+      "type": 1,
+      "save_id": 48
+    },
+    {
+      "record_index": 190,
+      "name": "ミツバチの羽",
+      "type": 2,
+      "save_id": 48
+    },
+    {
+      "record_index": 191,
+      "name": "コノハヒメ",
+      "type": 0,
+      "save_id": 59
+    },
+    {
+      "record_index": 192,
+      "name": "コノハの帽子",
+      "type": 1,
+      "save_id": 59
+    },
+    {
+      "record_index": 193,
+      "name": "コノハの羽",
+      "type": 2,
+      "save_id": 59
+    },
+    {
+      "record_index": 194,
+      "name": "オロシヒメ",
+      "type": 0,
+      "save_id": 61
+    },
+    {
+      "record_index": 195,
+      "name": "オロシのフード",
+      "type": 1,
+      "save_id": 61
+    },
+    {
+      "record_index": 196,
+      "name": "オロシのマスク",
+      "type": 2,
+      "save_id": 61
+    },
+    {
+      "record_index": 197,
+      "name": "オロシの化粧",
+      "type": 2,
+      "save_id": 128
+    },
+    {
+      "record_index": 198,
+      "name": "キツネヒメ",
+      "type": 0,
+      "save_id": 63
+    },
+    {
+      "record_index": 199,
+      "name": "キツネの角隠し",
+      "type": 1,
+      "save_id": 63
+    },
+    {
+      "record_index": 200,
+      "name": "キツネの尻尾",
+      "type": 2,
+      "save_id": 63
+    },
+    {
+      "record_index": 201,
+      "name": "《霧》の神衣",
+      "type": 0,
+      "save_id": 72
+    },
+    {
+      "record_index": 202,
+      "name": "《霧》の勾玉",
+      "type": 1,
+      "save_id": 72
+    },
+    {
+      "record_index": 203,
+      "name": "《船》の神衣",
+      "type": 0,
+      "save_id": 73
+    },
+    {
+      "record_index": 204,
+      "name": "《船》の勾玉",
+      "type": 1,
+      "save_id": 73
+    },
+    {
+      "record_index": 205,
+      "name": "《波》の神衣",
+      "type": 0,
+      "save_id": 74
+    },
+    {
+      "record_index": 206,
+      "name": "《波》の勾玉",
+      "type": 1,
+      "save_id": 74
+    },
+    {
+      "record_index": 207,
+      "name": "おまわりさんの制服",
+      "type": 0,
+      "save_id": 75
+    },
+    {
+      "record_index": 208,
+      "name": "おまわりさんの帽子",
+      "type": 1,
+      "save_id": 75
+    },
+    {
+      "record_index": 209,
+      "name": "半袖ブラウスの制服",
+      "type": 0,
+      "save_id": 76
+    },
+    {
+      "record_index": 210,
+      "name": "アマテラス様のロンＴ",
+      "type": 0,
+      "save_id": 77
+    },
+    {
+      "record_index": 211,
+      "name": "ビビッドキャップ",
+      "type": 1,
+      "save_id": 77
+    },
+    {
+      "record_index": 212,
+      "name": "おおぶりサングラス",
+      "type": 2,
+      "save_id": 77
+    },
+    {
+      "record_index": 213,
+      "name": "クラシックメイド",
+      "type": 0,
+      "save_id": 78
+    },
+    {
+      "record_index": 214,
+      "name": "クラシックブリム",
+      "type": 1,
+      "save_id": 78
+    },
+    {
+      "record_index": 215,
+      "name": "パステルスタジャン",
+      "type": 0,
+      "save_id": 79
+    },
+    {
+      "record_index": 216,
+      "name": "パステルベレー帽",
+      "type": 1,
+      "save_id": 79
+    },
+    {
+      "record_index": 217,
+      "name": "キャビンアテンダント",
+      "type": 0,
+      "save_id": 80
+    },
+    {
+      "record_index": 218,
+      "name": "CAキャップ",
+      "type": 1,
+      "save_id": 80
+    },
+    {
+      "record_index": 219,
+      "name": "海女の絣半纏",
+      "type": 0,
+      "save_id": 81
+    },
+    {
+      "record_index": 220,
+      "name": "海女の水中マスク",
+      "type": 1,
+      "save_id": 81
+    },
+    {
+      "record_index": 221,
+      "name": "なよ竹の十二単",
+      "type": 0,
+      "save_id": 82
+    },
+    {
+      "record_index": 222,
+      "name": "黄金竹の平額",
+      "type": 1,
+      "save_id": 82
+    },
+    {
+      "record_index": 223,
+      "name": "深海の着物",
+      "type": 0,
+      "save_id": 83
+    },
+    {
+      "record_index": 224,
+      "name": "竜宮の冠",
+      "type": 1,
+      "save_id": 83
+    },
+    {
+      "record_index": 225,
+      "name": "珊瑚玉の耳飾り",
+      "type": 2,
+      "save_id": 83
+    },
+    {
+      "record_index": 226,
+      "name": "チェックベストスーツ",
+      "type": 0,
+      "save_id": 84
+    },
+    {
+      "record_index": 227,
+      "name": "ウェリントンメガネ",
+      "type": 2,
+      "save_id": 84
+    },
+    {
+      "record_index": 228,
+      "name": "赤ケープのメルヘン服",
+      "type": 0,
+      "save_id": 91
+    },
+    {
+      "record_index": 229,
+      "name": "オオカミ耳ずきん",
+      "type": 1,
+      "save_id": 91
+    },
+    {
+      "record_index": 230,
+      "name": "初音ミク",
+      "type": 0,
+      "save_id": 98
+    },
+    {
+      "record_index": 231,
+      "name": "ヘッドホンと髪飾り",
+      "type": 1,
+      "save_id": 98
+    },
+    {
+      "record_index": 232,
+      "name": "エルフの旅装束",
+      "type": 0,
+      "save_id": 99
+    },
+    {
+      "record_index": 233,
+      "name": "エルフの守護石",
+      "type": 1,
+      "save_id": 99
+    },
+    {
+      "record_index": 234,
+      "name": "エルフの長耳",
+      "type": 2,
+      "save_id": 99
+    },
+    {
+      "record_index": 235,
+      "name": "鏡音リン",
+      "type": 0,
+      "save_id": 100
+    },
+    {
+      "record_index": 236,
+      "name": "ヘッドホンと髪飾り",
+      "type": 1,
+      "save_id": 100
+    },
+    {
+      "record_index": 237,
+      "name": "巡音ルカ",
+      "type": 0,
+      "save_id": 101
+    },
+    {
+      "record_index": 238,
+      "name": "ヘッドホンと髪飾り",
+      "type": 1,
+      "save_id": 101
+    },
+    {
+      "record_index": 239,
+      "name": "ベルダンディー",
+      "type": 0,
+      "save_id": 102
+    },
+    {
+      "record_index": 240,
+      "name": "不明",
+      "type": 1,
+      "save_id": 102
+    },
+    {
+      "record_index": 241,
+      "name": "不明",
+      "type": 2,
+      "save_id": 102
+    },
+    {
+      "record_index": 242,
+      "name": "制服ロビンソンの制服",
+      "type": 0,
+      "save_id": 103
+    },
+    {
+      "record_index": 243,
+      "name": "ばんそうこう",
+      "type": 2,
+      "save_id": 103
+    },
+    {
+      "record_index": 244,
+      "name": "ハッカドール１号",
+      "type": 0,
+      "save_id": 107
+    },
+    {
+      "record_index": 245,
+      "name": "髪飾り",
+      "type": 1,
+      "save_id": 107
+    },
+    {
+      "record_index": 246,
+      "name": "皇まとい",
+      "type": 0,
+      "save_id": 108
+    },
+    {
+      "record_index": 247,
+      "name": "髪飾り",
+      "type": 1,
+      "save_id": 108
+    },
+    {
+      "record_index": 248,
+      "name": "シャロの探偵服",
+      "type": 0,
+      "save_id": 109
+    },
+    {
+      "record_index": 249,
+      "name": "帽子",
+      "type": 1,
+      "save_id": 109
+    },
+    {
+      "record_index": 250,
+      "name": "おでかけ空色コーデ",
+      "type": 0,
+      "save_id": 110
+    },
+    {
+      "record_index": 251,
+      "name": "おでかけピンクベレー",
+      "type": 1,
+      "save_id": 110
+    },
+    {
+      "record_index": 252,
+      "name": "巫女の神衣",
+      "type": 0,
+      "save_id": 111
+    },
+    {
+      "record_index": 253,
+      "name": "巫女の花飾り",
+      "type": 1,
+      "save_id": 111
+    },
+    {
+      "record_index": 254,
+      "name": "《導き》の日輪",
+      "type": 2,
+      "save_id": 67
+    },
+    {
+      "record_index": 255,
+      "name": "《芸事》の扇",
+      "type": 2,
+      "save_id": 64
+    },
+    {
+      "record_index": 256,
+      "name": "《歌》の弦楽器",
+      "type": 2,
+      "save_id": 65
+    },
+    {
+      "record_index": 257,
+      "name": "《結び》の狛犬風船",
+      "type": 2,
+      "save_id": 66
+    },
+    {
+      "record_index": 258,
+      "name": "《花》のぬいぐるみ",
+      "type": 2,
+      "save_id": 69
+    },
+    {
+      "record_index": 259,
+      "name": "《料理》の玉杓子",
+      "type": 2,
+      "save_id": 71
+    },
+    {
+      "record_index": 260,
+      "name": "《ものづくり》の木槌",
+      "type": 2,
+      "save_id": 68
+    },
+    {
+      "record_index": 261,
+      "name": "《占い》の六連星",
+      "type": 2,
+      "save_id": 70
+    },
+    {
+      "record_index": 262,
+      "name": "《霧》の灯台",
+      "type": 2,
+      "save_id": 72
+    },
+    {
+      "record_index": 263,
+      "name": "《船》の金色横帆",
+      "type": 2,
+      "save_id": 73
+    },
+    {
+      "record_index": 264,
+      "name": "《波》の耳飾り",
+      "type": 2,
+      "save_id": 74
+    },
+    {
+      "record_index": 265,
+      "name": "さっぽろ雪まつり",
+      "type": 0,
+      "save_id": 112
+    },
+    {
+      "record_index": 266,
+      "name": "青森ねぶた祭",
+      "type": 0,
+      "save_id": 113
+    },
+    {
+      "record_index": 267,
+      "name": "秋田竿燈まつり",
+      "type": 0,
+      "save_id": 114
+    },
+    {
+      "record_index": 268,
+      "name": "仙台七夕まつり",
+      "type": 0,
+      "save_id": 115
+    },
+    {
+      "record_index": 269,
+      "name": "三社祭",
+      "type": 0,
+      "save_id": 116
+    },
+    {
+      "record_index": 270,
+      "name": "神田祭",
+      "type": 0,
+      "save_id": 117
+    },
+    {
+      "record_index": 271,
+      "name": "佐原の大祭",
+      "type": 0,
+      "save_id": 118
+    },
+    {
+      "record_index": 272,
+      "name": "高山祭",
+      "type": 0,
+      "save_id": 119
+    },
+    {
+      "record_index": 273,
+      "name": "名古屋まつり",
+      "type": 0,
+      "save_id": 120
+    },
+    {
+      "record_index": 274,
+      "name": "天神祭",
+      "type": 0,
+      "save_id": 121
+    },
+    {
+      "record_index": 275,
+      "name": "岸和田だんじり祭",
+      "type": 0,
+      "save_id": 122
+    },
+    {
+      "record_index": 276,
+      "name": "京都祇園祭",
+      "type": 0,
+      "save_id": 123
+    },
+    {
+      "record_index": 277,
+      "name": "鳥取しゃんしゃん祭",
+      "type": 0,
+      "save_id": 124
+    },
+    {
+      "record_index": 278,
+      "name": "西大寺会陽",
+      "type": 0,
+      "save_id": 125
+    },
+    {
+      "record_index": 279,
+      "name": "博多祇園山笠",
+      "type": 0,
+      "save_id": 126
+    },
+    {
+      "record_index": 280,
+      "name": "長崎くんち",
+      "type": 0,
+      "save_id": 127
+    },
+    {
+      "record_index": 281,
+      "name": "なし",
+      "type": 3,
+      "save_id": 2014
+    },
+    {
+      "record_index": 282,
+      "name": "くノ一の風車",
+      "type": 1,
+      "save_id": 129
+    },
+    {
+      "record_index": 283,
+      "name": "くノ一の刀",
+      "type": 2,
+      "save_id": 129
+    },
+    {
+      "record_index": 284,
+      "name": "くノ一装束",
+      "type": 0,
+      "save_id": 129
+    },
+    {
+      "record_index": 285,
+      "name": "かえるさんフード",
+      "type": 1,
+      "save_id": 130
+    },
+    {
+      "record_index": 286,
+      "name": "おたまじゃくしの傘",
+      "type": 2,
+      "save_id": 130
+    },
+    {
+      "record_index": 287,
+      "name": "みずたま模様のかっぱ",
+      "type": 0,
+      "save_id": 130
+    },
+    {
+      "record_index": 288,
+      "name": "リボンのカチューシャ",
+      "type": 1,
+      "save_id": 131
+    },
+    {
+      "record_index": 289,
+      "name": "パールイヤリング",
+      "type": 2,
+      "save_id": 131
+    },
+    {
+      "record_index": 290,
+      "name": "常夏チェックワンピ",
+      "type": 0,
+      "save_id": 131
+    },
+    {
+      "record_index": 291,
+      "name": "水色うさぎリボン",
+      "type": 1,
+      "save_id": 132
+    },
+    {
+      "record_index": 292,
+      "name": "ワンダーランドの鍵",
+      "type": 2,
+      "save_id": 132
+    },
+    {
+      "record_index": 293,
+      "name": "アリスエプロン",
+      "type": 0,
+      "save_id": 132
+    },
+    {
+      "record_index": 294,
+      "name": "ヒーローキャップ",
+      "type": 1,
+      "save_id": 133
+    },
+    {
+      "record_index": 295,
+      "name": "ヒーローマスク",
+      "type": 2,
+      "save_id": 133
+    },
+    {
+      "record_index": 296,
+      "name": "ヒーロースーツ",
+      "type": 0,
+      "save_id": 133
+    },
+    {
+      "record_index": 297,
+      "name": "パイレーツハット",
+      "type": 1,
+      "save_id": 134
+    },
+    {
+      "record_index": 298,
+      "name": "パイレーツアイパッチ",
+      "type": 2,
+      "save_id": 134
+    },
+    {
+      "record_index": 299,
+      "name": "パイレーツクイーン",
+      "type": 0,
+      "save_id": 134
+    },
+    {
+      "record_index": 300,
+      "name": "シューターゴーグル",
+      "type": 1,
+      "save_id": 135
+    },
+    {
+      "record_index": 301,
+      "name": "アクアシューター",
+      "type": 2,
+      "save_id": 135
+    },
+    {
+      "record_index": 302,
+      "name": "ビタミンカラーの水着",
+      "type": 0,
+      "save_id": 135
+    },
+    {
+      "record_index": 303,
+      "name": "アマテラス様のお面",
+      "type": 1,
+      "save_id": 136
+    },
+    {
+      "record_index": 304,
+      "name": "風鈴のイヤリング",
+      "type": 2,
+      "save_id": 136
+    },
+    {
+      "record_index": 305,
+      "name": "涼やか金魚柄浴衣",
+      "type": 0,
+      "save_id": 136
+    }
+  ]
+}
